@@ -21,7 +21,7 @@ This project uses labeled training data to build and test a model. Then we make 
 | `new_user` | 1 = first-time visitor, 0 = returning visitor |
 | `source` | Traffic source (Ads, Direct, Seo) |
 | `total_pages_visited` | Number of pages visited during the session |
-| `converted` | Target - 1 = signed up, 0 = did not sign up |
+| `converted` | Target: 1 = signed up, 0 = did not sign up |
 
 `conversion_data_test.csv` has the same columns except `converted`, which we need to predict.
 
