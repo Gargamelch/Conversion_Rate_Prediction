@@ -1,4 +1,4 @@
-# 📈 Conversion Rate Prediction
+# Conversion Rate Prediction
 
 A machine learning project that predicts if a website visitor will subscribe to the newsletter (converted). We use simple data about visitor behavior and demographics to find ways to improve sign-ups in the future.
 
